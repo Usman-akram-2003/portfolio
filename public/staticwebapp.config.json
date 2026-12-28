@@ -1,0 +1,20 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/assets/*",
+      "/apps/*",
+      "/*.{css,js,ico,png,jpg,jpeg,webp,svg,mp4,woff2}"
+    ]
+  },
+  "mimeTypes": {
+    ".mp4": "video/mp4",
+    ".webp": "image/webp",
+    ".svg": "image/svg+xml"
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  }
+}
