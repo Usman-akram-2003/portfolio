@@ -66,6 +66,20 @@ export function CraftAndAbout() {
                   <p key={idx}>{paragraph}</p>
                 ))}
               </div>
+
+              <div className="mt-8 flex items-center gap-3.5 border-t border-black/[0.07] pt-6">
+                <img
+                  src={PROFILE.avatarSrc}
+                  alt={PROFILE.name}
+                  className="h-12 w-12 rounded-full object-cover object-[center_24%] ring-1 ring-black/10"
+                />
+                <div>
+                  <div className="text-[15px] font-semibold tracking-[-0.015em] text-[#1D1D1F]">
+                    {PROFILE.name}
+                  </div>
+                  <div className="text-[13px] text-[#6E6E73]">{PROFILE.education}</div>
+                </div>
+              </div>
             </div>
 
             {/* Experience Timeline */}

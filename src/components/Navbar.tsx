@@ -17,11 +17,13 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a
           href="#"
-          className="flex items-center gap-2.5 text-[15px] font-semibold tracking-[-0.02em] text-[#1D1D1F] transition-opacity hover:opacity-75"
+          className="flex items-center gap-2.5 text-[15px] font-semibold tracking-[-0.02em] text-[#1D1D1F] transition-opacity hover:opacity-80"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#1D1D1F] text-[12px] font-semibold text-white">
-            {PROFILE.initials}
-          </span>
+          <img
+            src={PROFILE.avatarSrc}
+            alt={PROFILE.name}
+            className="h-8 w-8 rounded-full object-cover object-[center_24%] ring-1 ring-black/10"
+          />
           <span>{PROFILE.shortName}</span>
         </a>
 

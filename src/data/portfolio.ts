@@ -72,6 +72,7 @@ export const PROFILE = {
   name: 'M Usman Akram',
   shortName: 'M Usman Akram',
   initials: 'UA',
+  avatarSrc: '/profile.jpg',
   role: 'App Developer',
   education: 'BS CS · COMSATS University Islamabad',
   location: 'Islamabad, Pakistan',
