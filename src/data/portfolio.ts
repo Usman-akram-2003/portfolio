@@ -83,7 +83,7 @@ export const PROFILE = {
   heroSubtitle:
     'I’m M Usman Akram, an App Developer pursuing a BS in Computer Science at COMSATS University Islamabad. I design and engineer complete Windows desktop and Android mobile ecosystems—from multi-connection download suites to algorithmic university schedulers and cloud-synced apps.',
   metrics: [
-    { value: '06 Apps', label: 'Across 4 Product Suites' },
+    { value: '07 Apps', label: 'Across 5 Products' },
     { value: 'Win · Android', label: 'Desktop & Mobile Ecosystems' },
     { value: 'Flutter · Kotlin', label: 'Core Engineering Stack' },
     { value: 'BS CS', label: 'COMSATS University Islamabad' },
@@ -92,7 +92,7 @@ export const PROFILE = {
     'Great software solves real everyday friction across every screen you use—connecting Windows desktop power with fast, dependable Android companions.',
   aboutParagraphs: [
     'As a BS Computer Science student at COMSATS University Islamabad, I combine strong CS fundamentals—like Genetic Algorithms, Constraint Satisfaction, and multi-threaded networking—with clean, human-centered UI design.',
-    'I have built two full Windows + Android dual-app suites (FastDL and EduSync Scheduler) alongside two standalone mobile apps (Habit Tracker and Street Light Manager), owning architecture, engines, cloud synchronization, installers, and releases end to end.',
+    'I have built two full Windows + Android dual-app suites (FastDL and EduSync Scheduler), a server monitor for Windows and Android (OpsPulse), and two standalone mobile apps (Habit Tracker and Street Light Manager), owning architecture, engines, cloud synchronization, installers, and releases end to end.',
   ],
   socials: [
     { label: 'GitHub', href: 'https://github.com/Usman-akram-2003' },
@@ -376,6 +376,104 @@ export const PROJECTS: AppProject[] = [
         label: 'Viewer App Repo',
         url: 'https://github.com/Usman-akram-2003/Timetable_viewer_app',
       },
+    },
+  },
+  {
+    id: 'opspulse',
+    name: 'OpsPulse',
+    tagline:
+      'Server and Docker monitor for Windows and Android that alerts you when an app crashes, explains why in plain words, and fixes common causes safely.',
+    category: 'Developer Tools & DevOps',
+    year: '2026',
+    platforms: ['Windows', 'Android', 'Flutter'],
+    primaryPlatform: 'Windows + Android',
+    previewMode: 'dual',
+    featured: true,
+    logoSrc: '/apps/opspulse/logo.png',
+    screenshots: [
+      {
+        label: 'Server',
+        src: '/apps/opspulse/windows-server.png',
+        alt: 'OpsPulse for Windows showing live server charts and Docker containers',
+        frame: 'desktop',
+        darkBg: true,
+        appPart: 'Windows App',
+      },
+      {
+        label: 'Fix History',
+        src: '/apps/opspulse/windows-fix-history.png',
+        alt: 'OpsPulse for Windows fix history listing two crashed apps that Auto-fix brought back',
+        frame: 'desktop',
+        darkBg: true,
+        appPart: 'Windows App',
+      },
+      {
+        label: 'Logs',
+        src: '/apps/opspulse/windows-logs.png',
+        alt: 'OpsPulse for Windows container logs with errors highlighted and an Explain with AI button',
+        frame: 'desktop',
+        darkBg: true,
+        appPart: 'Windows App',
+      },
+      {
+        label: 'Home',
+        src: '/apps/opspulse/android-home.png',
+        alt: 'OpsPulse for Android home screen with server health and container counts',
+        frame: 'phone',
+        darkBg: true,
+        appPart: 'Android App',
+      },
+      {
+        label: 'Server',
+        src: '/apps/opspulse/android-server.png',
+        alt: 'OpsPulse for Android live server charts and Docker containers',
+        frame: 'phone',
+        darkBg: true,
+        appPart: 'Android App',
+      },
+      {
+        label: 'Auto-fix',
+        src: '/apps/opspulse/android-auto-fix.png',
+        alt: 'OpsPulse for Android Auto-fix switch, fix history, and Telegram alerts',
+        frame: 'phone',
+        darkBg: true,
+        appPart: 'Android App',
+      },
+    ],
+    accentColor: '#0284C7',
+    surfaceTint: '#F0F9FF',
+    statPrimary: 'Auto-fix',
+    statSecondary: 'SSH + Docker',
+    badge: 'New · In Testing',
+    summary:
+      'OpsPulse connects straight to Linux servers over SSH, so monitoring needs no account, cloud service, or agent on the server. It watches containers, CPU, memory, disk, websites, and certificates, and sends alerts to Windows, to Android even while the app is closed, or to Telegram.',
+    role: 'Creator & Developer (Windows + Android)',
+    timeline: 'In testing · Not released yet',
+    techStack: [
+      'Flutter (Win + Android)',
+      'SSH & Docker',
+      'Kotlin WorkManager',
+      'Gemini & OpenAI APIs',
+      'Win32 Tray App',
+      'Telegram Bot API',
+    ],
+    challenge:
+      'When a container crashes, developers without a server expert have to log in, read raw logs, and guess at commands on a live system, often long after users have noticed the problem.',
+    approach:
+      'Kept AI and actions apart: AI or the built-in rules explain the crash, but every fix is a command written in the app that checks first, stops if it is unsafe, and verifies the result. Auto-fix is off by default and tries at most three times in a row.',
+    highlights: [
+      'One-tap fixes: give a full Redis or an out-of-memory container more room, start a stopped database, or clean up a full disk, always after asking.',
+      'Auto-fix with history: brings crashed apps back by itself, leaves apps that were stopped by hand alone, and records whether each fix lasted.',
+      'Alerts while closed: Android WorkManager runs a background check about every 15 minutes, and an optional server script sends Telegram alerts by itself.',
+      'Privacy by design: passwords and keys stay in secure storage on the device, and server identities are checked on every connection.',
+    ],
+    metrics: [
+      { label: 'Automated Tests', value: '70' },
+      { label: 'Guided Fixes', value: '4' },
+      { label: 'Accounts Needed', value: '0' },
+    ],
+    links: {
+      statusBadge: 'In Testing · Windows + Android',
     },
   },
   {

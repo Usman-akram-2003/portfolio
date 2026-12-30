@@ -1,6 +1,6 @@
 # M Usman Akram — App Developer Portfolio
 
-Minimalist portfolio showcasing **FastDL Suite** (Windows + Android), **EduSync Scheduler Suite** (Windows Admin + Android Viewer + Demo Video), **Habit Tracker ("Level Up")**, and **Street Light Manager** (Admin + Employee).
+Minimalist portfolio showcasing **FastDL Suite** (Windows + Android), **EduSync Scheduler Suite** (Windows Admin + Android Viewer + Demo Video), **OpsPulse** (Windows + Android), **Habit Tracker ("Level Up")**, and **Street Light Manager** (Admin + Employee).
 
 ## Local Development
 
