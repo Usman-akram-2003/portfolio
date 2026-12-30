@@ -369,14 +369,7 @@ export const PROJECTS: AppProject[] = [
       { label: 'Conflict Check', value: '0 Clashes' },
     ],
     demoDuration: '3:06',
-    links: {
-      github: 'https://github.com/Usman-akram-2003/Timetable_maker_app',
-      githubLabel: 'Admin App Repo',
-      secondaryRepo: {
-        label: 'Viewer App Repo',
-        url: 'https://github.com/Usman-akram-2003/Timetable_viewer_app',
-      },
-    },
+    links: {},
   },
   {
     id: 'opspulse',
