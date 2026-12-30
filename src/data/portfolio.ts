@@ -535,7 +535,7 @@ export const PROJECTS: AppProject[] = [
       { label: 'Cloud Backend', value: 'Firebase' },
     ],
     links: {
-      statusBadge: 'Local Flutter Build',
+      github: 'https://github.com/Usman-akram-2003/habit-tracker',
     },
   },
   {
